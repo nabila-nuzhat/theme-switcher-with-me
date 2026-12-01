@@ -5,7 +5,7 @@
 
 :root[data-theme="light"] {
   /* ------ MY THEME colors------ */
-   /* color-scheme: light;
+  /* color-scheme: light;
  --page-bg: #F0E9DA;
   --card-bg: #FFFFFF;
   --secondary-bg: #E9E0D0;
@@ -94,28 +94,28 @@
 
 
 /* =================================
-   4. ACCESSIBLE THEME
+4. ACCESSIBLE THEME
 ================================= */
 
 :root[data-theme="accessible"] {
-   /* ------ MY THEME colors------ */
-   /* color-scheme: light;
-   
-   --page-bg: #F4F6F8;
-   --card-bg: #FFFFFF;
-   --secondary-bg: #E6EDF3;
-   
-   --primary: #005A9C;
-   --primary-hover: #003F70;
-   
-   --text: #142D46;
-   --muted: #46596C;
-   --border: #8999A8;
-   
-   --status-bg: #D9EFE8;
-   --status-text: #006B55; */
-   /* ----PRACTISE theme colors--- */
-    --color-background: #ffffff;
+  /* ------ MY THEME colors------ */
+  /* color-scheme: light;
+  
+  --page-bg: #F4F6F8;
+  --card-bg: #FFFFFF;
+  --secondary-bg: #E6EDF3;
+  
+  --primary: #005A9C;
+  --primary-hover: #003F70;
+  
+  --text: #142D46;
+  --muted: #46596C;
+  --border: #8999A8;
+  
+  --status-bg: #D9EFE8;
+  --status-text: #006B55; */
+  /* ----PRACTISE theme colors--- */
+  --color-background: #ffffff;
   --color-surface: #ffffff;
   --color-text: #000000;
   --color-text-muted: #333333;
@@ -124,11 +124,38 @@
 }
 
 
+
 /* =================================
-   5. COMMON STYLES
+5. COMMON STYLES (MY CSS) Later---------------------------
+================================= */
+/* ----PRACTISE common CSS--- */
+
+body {
+  background: var(--color-background);
+  color: var(--color-text);
+}
+
+.card {
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  padding: 24px;
+  border-radius: 12px;
+}
+
+.primary-button {
+  background: var(--color-primary);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+}
+
+/* =================================
+5. COMMON STYLES (MY CSS) Later---------------------------
 ================================= */
 
-* {
+/* * {
   box-sizing: border-box;
 }
 
@@ -142,7 +169,7 @@ body {
   color: var(--text);
 
   transition: background 0.2s, color 0.2s;
-}
+} */
 
 
 /* =================================
