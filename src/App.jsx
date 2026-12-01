@@ -1,8 +1,10 @@
 import { useState } from 'react'
-import './App.css'
+// import './App.css'
 import { ThemeProvider } from './ThemeContext';
 import ThemeDisplay from './components/ThemeDisplay';
 import ThemeButton from './components/ThemeButton';
+import OrderCard from './components/OrderCard';
+
 
 function App() {
 /**  ==========================================================
@@ -53,6 +55,7 @@ function App() {
   <ThemeProvider>
     <ThemeDisplay />
     <ThemeButton />
+    <OrderCard/>
   </ThemeProvider>
   
     </>

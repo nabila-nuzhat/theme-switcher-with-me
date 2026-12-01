@@ -20,15 +20,15 @@ import { createContext, useContext, useState } from "react";
 // // both are ok. professionally used null for practical use
 // const ThemeContext = createContext(null);
 const ThemeContext = createContext("light"); //.........createContext is placed outside ThemeProvider so the context object is created only once and can be exported for other components to consume.
-function useTheme(){
-  return useContext(ThemeContext); // //..........When declare useTheme() inside ThemeProvider, it becomes a local function.That means it is only accessible inside ThemeProvider. // // JavaScript function declarations are hoisted, so their declaration order does not create a problem here.
-  // const contextForTheme = useContext(ThemeContext);
-  // return contextForTheme;
-}
+// function useTheme() {
+//   return useContext(ThemeContext); // //..........When declare useTheme() inside ThemeProvider, it becomes a local function.That means it is only accessible inside ThemeProvider. // // JavaScript function declarations are hoisted, so their declaration order does not create a problem here.
+//   // const contextForTheme = useContext(ThemeContext);
+//   // return contextForTheme;
+// }
 function ThemeProvider({ children }) {
-  
+
   const [theme, setTheme] = useState("light"); // // ........made in  theme practise stage 4 : Create a Context Provider // // stage 7: for Creating a custom useTheme() Hook
- 
+
 
   return (
     <ThemeContext.Provider value={{ theme, setTheme }}>
@@ -36,6 +36,12 @@ function ThemeProvider({ children }) {
     </ThemeContext.Provider>
   )
 
+}
+
+function useTheme(){ // // theme practise stage 4 : Create a Custom Hook
+  return useContext(ThemeContext); // //..........When declare useTheme() inside ThemeProvider, it becomes a local function.That means it is only accessible inside ThemeProvider.
+  // const contextForTheme = useContext(ThemeContext);
+  // return contextForTheme;
 }
 
 export default ThemeContext;

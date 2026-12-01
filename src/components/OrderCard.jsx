@@ -1,6 +1,9 @@
 import React from 'react'
+import { useTheme } from '../ThemeContext';
+import '../styles.css'
 /*  ----PRACTISE Order card Component colors--- */
 function OrderCard() {
+    const {theme, setTheme} = useTheme();
     return (
         <div className="card">
             <h2>Order #NK-1001</h2>
@@ -9,6 +12,8 @@ function OrderCard() {
             <button className="primary-button">
                 View Order
             </button>
+            {/* <button onClick={() => { setTheme(prev3 => (prev3 === 'light' ? "dark" : "light")) }} > {theme} </button>
+            <br /><br /> */}
         </div>
     )
 }

@@ -2,6 +2,8 @@
 /* =================================
    1. LIGHT THEME - BRAND
 ================================= */
+/* ----PRACTISE CSS --- START*/
+
 
 :root[data-theme="light"] {
   /* ------ MY THEME colors------ */
@@ -123,12 +125,28 @@
   --color-border: #000000;
 }
 
+/* ----PRACTISE common CSS--- END */ 
 
 
 /* =================================
-5. COMMON STYLES (MY CSS) Later---------------------------
+5. COMMON STYLES (MY CSS) Later--------------------------- 
 ================================= */
-/* ----PRACTISE common CSS--- */
+/* ----PRACTISE common CSS--- START */ 
+
+:root {
+  --color-background: #f7f3ed;
+  --color-surface: #ffffff;
+  --color-text: #292521;
+  --color-text-muted: #756e67;
+  --color-primary: #a84d3e;
+  --color-border: #e6ddd2;
+}
+
+.card {
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+}
 
 body {
   background: var(--color-background);
@@ -150,6 +168,7 @@ body {
   padding: 10px 16px;
   border-radius: 6px;
 }
+/* ----PRACTISE CSS--- END */ 
 
 /* =================================
 5. COMMON STYLES (MY CSS) Later---------------------------
