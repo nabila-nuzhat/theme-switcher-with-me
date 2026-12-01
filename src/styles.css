@@ -4,21 +4,29 @@
 ================================= */
 
 :root[data-theme="light"] {
-  color-scheme: light;
-
-  --page-bg: #F0E9DA;
+  /* ------ MY THEME colors------ */
+   /* color-scheme: light;
+ --page-bg: #F0E9DA;
   --card-bg: #FFFFFF;
   --secondary-bg: #E9E0D0;
-
+  
   --primary: #E91519;
   --primary-hover: #C91015;
-
+  
   --text: #514A43;
   --muted: #81766A;
   --border: #DED5C6;
 
   --status-bg: #E2F2E6;
-  --status-text: #27734A;
+  --status-text: #27734A; */
+
+  /* ----PRACTISE theme colors--- */
+  --color-background: #f7f3ed;
+  --color-surface: #ffffff;
+  --color-text: #292521;
+  --color-text-muted: #756e67;
+  --color-primary: #a84d3e;
+  --color-border: #e6ddd2;
 }
 
 
@@ -27,7 +35,8 @@
 ================================= */
 
 :root[data-theme="dark"] {
-  color-scheme: dark;
+  /* ------ MY THEME colors------ */
+  /* color-scheme: dark;
 
   --page-bg: #211F1D;
   --card-bg: #302C29;
@@ -41,7 +50,15 @@
   --border: #554B43;
 
   --status-bg: #244735;
-  --status-text: #9AE6B4;
+  --status-text: #9AE6B4; */
+
+  /* ----PRACTISE theme colors--- */
+  --color-background: #191817;
+  --color-surface: #292725;
+  --color-text: #f5f1eb;
+  --color-text-muted: #c1b8ad;
+  --color-primary: #e38a75;
+  --color-border: #49423d;
 }
 
 
@@ -50,21 +67,29 @@
 ================================= */
 
 :root[data-theme="soothing"] {
-  color-scheme: light;
-
+  /* ------ MY THEME colors------ */
+  /* color-scheme: light;
+  
   --page-bg: #E9EDE5;
   --card-bg: #F6F7F1;
   --secondary-bg: #DCE4D9;
-
+  
   --primary: #718B79;
   --primary-hover: #58715F;
-
+  
   --text: #37483E;
   --muted: #68786C;
   --border: #CFD9CE;
-
+  
   --status-bg: #DCEBDD;
-  --status-text: #376A4B;
+  --status-text: #376A4B; */
+  /* ----PRACTISE theme colors--- */
+  --color-background: #e9eee8;
+  --color-surface: #f8faf6;
+  --color-text: #28372f;
+  --color-text-muted: #58685e;
+  --color-primary: #587b68;
+  --color-border: #cbd7cc;
 }
 
 
@@ -73,21 +98,29 @@
 ================================= */
 
 :root[data-theme="accessible"] {
-  color-scheme: light;
-
-  --page-bg: #F4F6F8;
-  --card-bg: #FFFFFF;
-  --secondary-bg: #E6EDF3;
-
-  --primary: #005A9C;
-  --primary-hover: #003F70;
-
-  --text: #142D46;
-  --muted: #46596C;
-  --border: #8999A8;
-
-  --status-bg: #D9EFE8;
-  --status-text: #006B55;
+   /* ------ MY THEME colors------ */
+   /* color-scheme: light;
+   
+   --page-bg: #F4F6F8;
+   --card-bg: #FFFFFF;
+   --secondary-bg: #E6EDF3;
+   
+   --primary: #005A9C;
+   --primary-hover: #003F70;
+   
+   --text: #142D46;
+   --muted: #46596C;
+   --border: #8999A8;
+   
+   --status-bg: #D9EFE8;
+   --status-text: #006B55; */
+   /* ----PRACTISE theme colors--- */
+    --color-background: #ffffff;
+  --color-surface: #ffffff;
+  --color-text: #000000;
+  --color-text-muted: #333333;
+  --color-primary: #003f8c;
+  --color-border: #000000;
 }
 
 
@@ -113,10 +146,10 @@ body {
 
 
 /* =================================
-   6. DEMO CARD
+   6. DEMO CARD (MY CSS) Later---------------------------
 ================================= */
 
-.demo-container {
+/* .demo-container {
   min-height: 100vh;
 
   display: flex;
@@ -233,4 +266,4 @@ h2 {
   text-align: center;
   color: var(--muted);
   font-size: 12px;
-}
+} */
