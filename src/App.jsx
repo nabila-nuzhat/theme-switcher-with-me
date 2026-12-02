@@ -46,7 +46,7 @@ function App() {
 <br></br>
 <br></br>
     {/* button toggle test 2 ------------------- */}
- <button type="button" onClick={()=>{setThemeBangla((prev2)=>prev2==='roddur' ? 'akash meghla' : 'roddur')}}> Ami chai  </button>
+ <button className='primary-button' type="button" onClick={()=>{setThemeBangla((prev2)=>prev2==='roddur' ? 'akash meghla' : 'roddur')}}> Ami chai  </button>
     <h2>{themeBangla}</h2>
 
     {/* ===================================================

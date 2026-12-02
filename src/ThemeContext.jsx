@@ -15,7 +15,7 @@
  * theme practise stage 4 : Create a Context Provider
   ====================================================== */
 
-import { createContext, useContext, useState } from "react";
+import { createContext, useContext, useEffect, useState } from "react";
 
 // // both are ok. professionally used null for practical use
 // const ThemeContext = createContext(null);
@@ -29,6 +29,9 @@ function ThemeProvider({ children }) {
 
   const [theme, setTheme] = useState("light"); // // ........made in  theme practise stage 4 : Create a Context Provider // // stage 7: for Creating a custom useTheme() Hook
 
+  useEffect(()=>{
+    document.documentElement.setAttribute("data-theme", theme);}
+    , [theme]);
 
   return (
     <ThemeContext.Provider value={{ theme, setTheme }}>
