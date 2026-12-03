@@ -68,7 +68,9 @@
    3. SOOTHING THEME
 ================================= */
 
-:root[data-theme="soothing"] {
+/* :root[data-theme="soothing"] { */
+/* :root[data-theme="low-glare"] { */
+:root[data-theme="pdsEye-friendly"] { /*renamed soothing to pdsEye-friendly*/
   /* ------ MY THEME colors------ */
   /* color-scheme: light;
   

@@ -25,6 +25,8 @@ const ThemeContext = createContext("light"); //.........createContext is placed 
 //   // const contextForTheme = useContext(ThemeContext);
 //   // return contextForTheme;
 // }
+
+const availableTheme = [light, dark, soothing, pdsEye-friendly, accessible]
 function ThemeProvider({ children }) {
 
   const [theme, setTheme] = useState("light"); // // ........made in  theme practise stage 4 : Create a Context Provider // // stage 7: for Creating a custom useTheme() Hook
