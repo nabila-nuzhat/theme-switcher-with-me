@@ -69,8 +69,8 @@
 ================================= */
 
 /* :root[data-theme="soothing"] { */
-/* :root[data-theme="low-glare"] { */
-:root[data-theme="pdsEye-friendly"] { /*renamed soothing to pdsEye-friendly*/
+:root[data-theme="low-glare"]{ /*renamed pdsEye-friendly to low-glare */
+/*:root[data-theme="pdsEye-friendly"]*//* { /*renamed soothing to pdsEye-friendly*/
   /* ------ MY THEME colors------ */
   /* color-scheme: light;
   
@@ -101,7 +101,7 @@
 4. ACCESSIBLE THEME
 ================================= */
 
-:root[data-theme="accessible"] {
+:root[data-theme="blue-white"] {
   /* ------ MY THEME colors------ */
   /* color-scheme: light;
   

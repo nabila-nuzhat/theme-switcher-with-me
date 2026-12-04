@@ -26,13 +26,19 @@ const ThemeContext = createContext("light"); //.........createContext is placed 
 //   // return contextForTheme;
 // }
 
-const availableTheme = [light, dark, soothing, pdsEye-friendly, accessible]
+// const availableTheme = ["light", "dark", "soothing", "pdsEye-friendly", "accessible"]
 function ThemeProvider({ children }) {
 
-  const [theme, setTheme] = useState("light"); // // ........made in  theme practise stage 4 : Create a Context Provider // // stage 7: for Creating a custom useTheme() Hook
+  // const [theme, setTheme] = useState("light"); // // ........made in  theme practise stage 4 : Create a Context Provider // // stage 7: for Creating a custom useTheme() Hook
 
+  const [theme, setTheme] = useState(
+    ()=> localStorage.getItem("nilus-chosen-theme") || "light" // // ........Task 14: Load the saved theme on page refresh
+  ); 
   useEffect(()=>{
-    document.documentElement.setAttribute("data-theme", theme);}
+    document.documentElement.setAttribute("data-theme", theme);
+  
+    localStorage.setItem("nilus-chosen-theme", theme); // // ............Task 13: Save the selected theme
+  }
     , [theme]);
 
   return (
