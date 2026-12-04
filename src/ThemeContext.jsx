@@ -32,7 +32,7 @@ function ThemeProvider({ children }) {
   // const [theme, setTheme] = useState("light"); // // ........made in  theme practise stage 4 : Create a Context Provider // // stage 7: for Creating a custom useTheme() Hook
 
   const [theme, setTheme] = useState(
-    ()=> localStorage.getItem("nilus-chosen-theme") || "light" // // ........Task 14: Load the saved theme on page refresh
+    ()=> localStorage.getItem("nilus-chosen-theme") || "light" // // ........Task 14: Load the saved theme on page refresh // // React uses the function as a lazy initializer. It reads storage when initializing the state, rather than calling getItem() on every render.
   ); 
   useEffect(()=>{
     document.documentElement.setAttribute("data-theme", theme);
