@@ -4,6 +4,7 @@ import { ThemeProvider } from './ThemeContext';
 import ThemeDisplay from './components/ThemeDisplay';
 import ThemeButton from './components/ThemeButton';
 import OrderCard from './components/OrderCard';
+import ThemeSwitcherButton from './components/ThemeSwitcherButton';
 
 
 function App() {
@@ -53,6 +54,7 @@ function App() {
   theme practise stage 5 : Read Context from another component
   ======================================================  */}
   <ThemeProvider>
+    <ThemeSwitcherButton/>
     <ThemeDisplay />
     <ThemeButton />
     <OrderCard/>
