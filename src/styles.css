@@ -69,8 +69,10 @@
 ================================= */
 
 /* :root[data-theme="soothing"] { */
-:root[data-theme="low-glare"]{ /*renamed pdsEye-friendly to low-glare */
-/*:root[data-theme="pdsEye-friendly"]*//* { /*renamed soothing to pdsEye-friendly*/
+:root[data-theme="low-glare"] {
+  /*renamed pdsEye-friendly to low-glare */
+  /*:root[data-theme="pdsEye-friendly"]*/
+  /* { /*renamed soothing to pdsEye-friendly*/
   /* ------ MY THEME colors------ */
   /* color-scheme: light;
   
@@ -127,13 +129,13 @@
   --color-border: #000000;
 }
 
-/* ----PRACTISE common CSS--- END */ 
+/* ----PRACTISE common CSS--- END */
 
 
 /* =================================
 5. COMMON STYLES (MY CSS) Later--------------------------- 
 ================================= */
-/* ----PRACTISE common CSS--- START */ 
+/* ----PRACTISE common CSS--- START */
 
 :root {
   --color-background: #f7f3ed;
@@ -169,8 +171,17 @@ body {
   border: none;
   padding: 10px 16px;
   border-radius: 6px;
+  margin-right: 10px;
+
+  cursor: pointer;
+  transition: opacity 0.2s ease;
 }
-/* ----PRACTISE CSS--- END */ 
+/* multiple buttons of Themes : selected button opacity */
+.theme-button-selected {
+  opacity: 0.7;
+}
+
+/* ----PRACTISE CSS--- END */
 
 /* =================================
 5. COMMON STYLES (MY CSS) Later---------------------------
