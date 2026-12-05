@@ -181,6 +181,11 @@ body {
   opacity: 0.7;
 }
 
+ul li{
+  list-style-type: none;
+  margin-bottom: 5px;
+}
+
 /* ----PRACTISE CSS--- END */
 
 /* =================================

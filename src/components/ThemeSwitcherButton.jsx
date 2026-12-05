@@ -21,7 +21,15 @@ function ThemeSwitcherButton() {
             <ul>
                 {themes.map((themeListOption) => (
                     <li key={themeListOption}>
-                        <button className='primary-button'> {themeListOption} </button>
+                        <button
+                            className={theme === themeListOption
+                                ? "primary-button theme-button-selected"
+                                : "primary-button" // // .......................theme = the selected theme button then opacity 0.5, the rest is main button design with no low opacity
+                            }
+                            onClick={() => setTheme(themeListOption)}
+                        >
+                            {themeListOption}
+                        </button>
                     </li>
                 ))}
             </ul>
@@ -29,7 +37,7 @@ function ThemeSwitcherButton() {
 
             <div className='card'>
                 <h1>Multiple Theme Switcher Buttons: </h1>
-                
+
                 {/* multiple buttons of Themes */}
                 {themes.map((themeSingleButton) => (
                     <button
