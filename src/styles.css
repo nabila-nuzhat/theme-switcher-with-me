@@ -163,6 +163,7 @@ body {
   border: 1px solid var(--color-border);
   padding: 24px;
   border-radius: 12px;
+  margin: 20px 0;
 }
 
 .primary-button {
