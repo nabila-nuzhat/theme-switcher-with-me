@@ -16,7 +16,7 @@
   ====================================================== */
 
 import { createContext, useContext, useEffect, useState } from "react";
-import themes from "./constants/themes.js";
+import themes from "./constants/themes.js"; // // collection of multiple custom themes
 
 // // both are ok. professionally used null for practical use
 // const ThemeContext = createContext(null);
@@ -28,8 +28,7 @@ const ThemeContext = createContext(null); // //........When no matching Provider
 //   // return contextForTheme;
 // }
 
-/* Validate Themes----------------- */
-
+/* ThemeProvider Component */
 function ThemeProvider({ children }) {
 
   // const [theme, setTheme] = useState("light"); // // ........made in  theme practise stage 4 : Create a Context Provider // // stage 7: for Creating a custom useTheme() Hook
@@ -64,8 +63,8 @@ function ThemeProvider({ children }) {
   // )
 
   /* =========================================================================
-    Stage 5 — Practise System theme and OS preference
-    NEW CODE with SYSTEM THEME PREFERENCE  
+    NEW CODE with SYSTEM THEME PREFERENCE
+    Stage 5 — Practise System theme and OS preference  
     ==========================================================================
   */
 
@@ -124,8 +123,9 @@ function ThemeProvider({ children }) {
 
 
 
-
-// useTheme custom hook
+/**
+ * useTheme() custom hook
+ */
 
 function useTheme() { // // theme practise stage 4 : Create a Custom Hook
   return useContext(ThemeContext); // //..........When declare useTheme() inside ThemeProvider, it becomes a local function.That means it is only accessible inside ThemeProvider.
