@@ -1,3 +1,4 @@
+// Multiple Themes Switcher Componnent------------------------
 import React from 'react'
 import { useTheme } from '../ThemeContext'
 import themes from '../constants/themes.js';
@@ -8,6 +9,7 @@ function ThemeSwitcherButton() {
             <h1>
                 Theme Switcher: {theme}
             </h1>
+            <h3>Using Select-Options Element</h3>
             {/* select-option Dropdown of themes */}
 
             <select value={theme} onChange={(event) => setTheme(event.target.value)}>
@@ -18,6 +20,8 @@ function ThemeSwitcherButton() {
 
 
             {/* list items of themes */}
+            <h1>Multiple Theme Switcher Buttons: using ul li elements </h1>
+
             <ul>
                 {themes.map((themeListOption) => (
                     <li key={themeListOption}>
@@ -36,7 +40,7 @@ function ThemeSwitcherButton() {
 
 
             <div className='card'>
-                <h1>Multiple Theme Switcher Buttons: </h1>
+                <h1>Multiple Theme Switcher Buttons: using button elements </h1>
 
                 {/* multiple buttons of Themes */}
                 {themes.map((themeSingleButton) => (
