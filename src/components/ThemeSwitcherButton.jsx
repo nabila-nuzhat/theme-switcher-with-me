@@ -67,24 +67,15 @@ function ThemeSwitcherButton() {
                     <label key={themeRadioButton}>
                         <input 
                             type='radio'
-                            name='theme'
+                            name='theme' // all radio buttons belong to same group
                             value={themeRadioButton}
-                            checked ={theme === themeRadioButton}
+                            checked ={theme === themeRadioButton} // Is this option currently selected?
                             onChange={()=>setTheme(themeRadioButton)}
                         >
                        
                         </input>
                          {themeRadioButton}
                     </label>
-                    // <button
-                    //     // className='primary-button' 
-                    //     className={theme === themeSingleButton
-                    //         ? "primary-button theme-button-selected"
-                    //         : "primary-button" // // .......................theme = the selected theme button then opacity 0.5, the rest is main button design with no low opacity
-                    //     }
-                    //     key={themeSingleButton}
-                    //     onClick={() => setTheme(themeSingleButton)}
-                    // > {themeSingleButton} </button>
                 )
                 )}
 
