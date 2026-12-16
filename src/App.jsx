@@ -16,6 +16,7 @@ import OrdersPage from './pages/OrdersPage';
 import DashboardLayout from './layouts/DashboardLayout';
 import DashboardHome from './pages/DashboardHome';
 import SettingsPage from './pages/SettingsPage';
+import NotFound from './pages/NotFound';
 // import ThemedAppLayout from './layouts/ThemedAppLayout';
 
 
@@ -100,7 +101,7 @@ function App() {
 
         {/* Routes + Route */}
         <Routes>
-          {/* ============== Login Route oytside ThemedAppLayout ======================== */}
+          {/* ============== Login Route oytside ThemedAppLayout: POSTONE for later ======================== */}
           <Route
             path="/login"
             element={<LoginPage />}
@@ -152,6 +153,10 @@ function App() {
             </Route>
             {/* </Routes> */}
           {/* </Route> */}
+
+          <Route 
+          path='*'
+          element={<NotFound/>}/>
 
         </Routes>
       </div>
