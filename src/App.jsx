@@ -4,18 +4,19 @@ import { Link, Route, Routes } from 'react-router';
 import { ThemeProvider } from './ThemeContext';
 import ThemeDisplay from './components/ThemeDisplay';
 import ThemeButton from './components/ThemeButton';
-import OrderCard from './components/OrderCard';
+// import OrderCard from './components/OrderCard';
 import ThemeSwitcherButton from './components/ThemeSwitcherButton';
 
 
 /* Pages: import Practise React Router  */
 import Home from './pages/Home';
 import LoginPage from './pages/LoginPage';
-import DashboardPage from './pages/DashboardPage';
+// import DashboardPage from './pages/DashboardPage';
 import OrdersPage from './pages/OrdersPage';
 import DashboardLayout from './layouts/DashboardLayout';
 import DashboardHome from './pages/DashboardHome';
 import SettingsPage from './pages/SettingsPage';
+// import ThemedAppLayout from './layouts/ThemedAppLayout';
 
 
 
@@ -46,6 +47,15 @@ function App() {
   return (
     <>
 
+    {/* NAV menu */}
+      {/* <nav>
+        <Link to="/">Home</Link>{" "}
+        <Link to="/login">Login</Link>{" "}
+        <Link to="/dashboard">Dashboard</Link>{" "}
+        <Link to="/orders">Orders</Link>
+      </nav>
+      */}
+
       {/* ==========================================================
      theme practise stage 1 :  Create a theme selection state
 ============================================================== */}
@@ -66,28 +76,47 @@ function App() {
       {/* ===================================================
   theme practise stage 5 : Read Context from another component
   ======================================================  */}
-      <ThemeProvider>
-        {/* Routing Practise- Declaritive */}
-        <div>
-          <nav>
-            <Link to="/">Home</Link>{" "}
-            <Link to="/login">Login</Link>{" "}
-            <Link to="/dashboard">Dashboard</Link>{" "}
-            <Link to="/orders">Orders</Link>
-          </nav>
-
-
-          {/* Routes + Route */}
-          <Routes>
-            <Route
-              path="/"
-              element={<Home />}
-            />
+      {/* <Routes>
 
             <Route
               path="/login"
               element={<LoginPage />}
             />
+  </Routes> */}
+      {/* ===============================Theme Provider moving to Moving to ThemedApplayout.jsx for commoon layout with Theme Provider, so that Login page can be out of Theme switcher ========================================= */}
+      <ThemeProvider>
+      {/* Routing Practise- Declaritive */}
+      <div>
+        {/* Menu bar Moving to ThemedApplayout.jsx for commoon layout with Theme Provider, so that Login page can be out of Theme switcher.-------------- */}
+        <nav>
+              <Link to="/">Home</Link>{" "}
+              <Link to="/login">Login</Link>{" "}
+              <Link to="/dashboard">Dashboard</Link>{" "}
+              <Link to="/orders">Orders</Link>
+            </nav>
+
+            
+
+
+        {/* Routes + Route */}
+        <Routes>
+          {/* ============== Login Route oytside ThemedAppLayout ======================== */}
+          <Route
+            path="/login"
+            element={<LoginPage />}
+          />
+          {/* NEW: After applying ThemedAppLayout to wrap the app, Login page outside Theme switcher */}\
+{/* apply  */}
+          {/* <Route element={<ThemedAppLayout />} > */} 
+            {/* <Route
+            path="/"
+            element={<Home />}
+          /> */}
+            <Route
+              index
+              element={<Home />}
+            />
+
             {/* Dashboard section------------------ */}
             {/* before Nested Layout: Dashboard */}
             {/* <Route
@@ -122,15 +151,16 @@ function App() {
               />
             </Route>
             {/* </Routes> */}
+          {/* </Route> */}
 
-
-
-          </Routes>
-        </div>
-        <ThemeSwitcherButton />
+        </Routes>
+      </div>
+      {/* Moved to Dashboard Layout : POSTPONE FOR LATER--------- */}
+      <ThemeSwitcherButton />
         <ThemeDisplay />
         <ThemeButton />
-        <OrderCard />
+      {/* Moved to OrdersPage---------------- */}
+      {/* <OrderCard /> */}
       </ThemeProvider>
     </>
 
