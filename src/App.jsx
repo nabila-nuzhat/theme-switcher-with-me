@@ -17,6 +17,7 @@ import DashboardLayout from './layouts/DashboardLayout';
 import DashboardHome from './pages/DashboardHome';
 import SettingsPage from './pages/SettingsPage';
 import NotFound from './pages/NotFound';
+import DashboardPage from './pages/DashboardPage';
 // import ThemedAppLayout from './layouts/ThemedAppLayout';
 
 
@@ -136,9 +137,14 @@ function App() {
               path="/dashboard"
               element={<DashboardLayout />}
             >
-              <Route
+              {/* <Route
                 index
                 element={<DashboardHome />}
+              /> */}
+    {/* DashboardPage page is changed to index in place of DashBoardHome  */}
+              <Route
+                index
+                element={<DashboardPage />}
               />
 
               <Route
