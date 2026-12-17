@@ -187,6 +187,28 @@ ul li{
   margin-bottom: 5px;
 }
 
+/* Status Badge Peactise Style------------- */
+.status-confirmed {
+    background-color: #dcfce7;
+    color: #166534;
+    padding: 5px 12px;
+    border-radius: 20px;
+}
+
+.status-draft {
+    background-color: #fef3c7;
+    color: #92400e;
+    padding: 5px 12px;
+    border-radius: 20px;
+}
+
+.status-cancelled {
+    background-color: #fee2e2;
+    color: #991b1b;
+    padding: 5px 12px;
+    border-radius: 20px;
+}
+
 /* ----PRACTISE CSS--- END */
 
 /* =================================
