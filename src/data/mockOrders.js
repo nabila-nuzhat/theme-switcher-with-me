@@ -34,3 +34,15 @@ export const mockOrders = [
         status: "CANCELLED",
     },
 ];
+
+// TEST Order Object External-----------
+export const mockOrdersTEST2 = {
+    _id: "TEST_id_practice-001",
+    orderId: "NK-1001",
+    customerName: "Ayesha Rahman",
+    phone: "01700000001",
+    category: "Rice",
+    itemName: "Chicken Biryani",
+    total: 850,
+    status: "CONFIRMED",
+}

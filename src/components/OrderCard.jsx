@@ -2,16 +2,21 @@ import React from 'react'
 import { useTheme } from '../ThemeContext';
 import '../styles.css'
 import StatusBadge from './StatusBadge';
+
+
 /*  ----PRACTISE Order card Component colors--- */
-function OrderCard() {
+function OrderCard({ordersTest2}) {
     const {theme, setTheme} = useTheme();
     return (
+        
         <div className="card">
-            <h2>Order #NK-1001</h2>
+            {/* <h2>Order #NK-1001 {ordersTest.orderId} </h2> */}
+            <h2>Order #NK-1001 {ordersTest2._id} </h2> {/* // // TEST Order Object External----------- */}
             <p>Customer: Ayesha</p>
             <p>Order status: Confirmed</p>
             <button className="primary-button">
                 View Order
+                
             </button>
             <StatusBadge></StatusBadge>
             {/* <button onClick={() => { setTheme(prev3 => (prev3 === 'light' ? "dark" : "light")) }} > {theme} </button>
