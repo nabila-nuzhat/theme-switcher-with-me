@@ -1,10 +1,15 @@
 import React from 'react'
-import { mockOrders } from '../data/mockOrders'
+import '../styles.css'
+// import { mockOrders } from '../data/mockOrders'
 
-function StatusBadge() {
+function StatusBadge({ status }) {
 
   return (
-    <div>StatusBadge</div>
+    <span className={`status-${status.toLowerCase()}`} // // ..........Dynamoically add CSS Class to Changing Status // // in the mockOrders The "status" values are in ALL CAPITAL that is why toLOwerCase() to match the CSS class name.
+    >
+      {status}
+    </span>
+
   )
 }
 
